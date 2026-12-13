@@ -1,54 +1,117 @@
 <div align="center">
 
-<img src="public/icon.svg" width="72" alt="ForgeFlow logo">
+<a href="https://digvijayy.pages.dev/"><img src="docs/banner.svg" alt="ForgeFlow — simple billing for workshops and parts shops, with GST or without" width="100%"></a>
 
-# ForgeFlow — Workshop Billing
+<br><br>
 
-### Simple billing for machine-parts workshops — with GST or without — running on Cloudflare's edge.
-
-Type a part number, set the quantity, press <kbd>Enter</kbd> — the price fills in from your own price list.<br>
-Bills, stock, purchases, expenses, GST reports and staff logins — on every phone and computer in the shop.
+**Make a bill in seconds.** Type a part number, set the quantity, press <kbd>Enter</kbd> — the price fills in from your own MRP list.<br>
+Print a **GST invoice** or a **simple bill without GST**, on any phone or computer in the shop. Works offline, costs ₹0 to host.
 
 <br>
 
-[![Open the app](https://img.shields.io/badge/Open_the_app-digvijayy.pages.dev-1e5c45?style=for-the-badge&logo=googlechrome&logoColor=white)](https://digvijayy.pages.dev/)
+<a href="https://digvijayy.pages.dev/"><img src="https://img.shields.io/badge/Open_the_app-digvijayy.pages.dev-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open the app"></a>
+&nbsp;
+<a href="SETUP.md"><img src="https://img.shields.io/badge/Deploy_your_own-10_minutes-1c1917?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Deploy your own"></a>
 
-<br>
+<br><br>
 
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)](https://pages.cloudflare.com/)
 [![Cloudflare D1](https://img.shields.io/badge/Cloudflare_D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://developers.cloudflare.com/d1/)
 [![Supabase Auth](https://img.shields.io/badge/Supabase_Auth-3FCF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com/auth)
-[![JavaScript](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#-tech-stack)
-[![PWA](https://img.shields.io/badge/Works_offline-PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)](#-tech-stack)
-[![Tests](https://img.shields.io/badge/API_tests-8_passing-2ea44f?style=flat-square&logo=nodedotjs&logoColor=white)](test/api.test.mjs)
-[![Cost](https://img.shields.io/badge/Hosting_cost-₹0-2ea44f?style=flat-square)](#-free-plan-capacity)
+[![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#-tech-stack)
+[![Works offline](https://img.shields.io/badge/Works_offline-PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)](#-tech-stack)
+[![API tests](https://img.shields.io/badge/API_tests-8_passing-2ea44f?style=flat-square&logo=nodedotjs&logoColor=white)](test/api.test.mjs)
+[![Hosting cost](https://img.shields.io/badge/Hosting_cost-₹0-2ea44f?style=flat-square)](#-free-plan-capacity)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
 <br>
 
-[**Live app**](https://digvijayy.pages.dev/) · [**Deploy your own**](SETUP.md) · [**Report a bug**](https://github.com/digvijay165/forgeflow/issues) · [**Original edition**](https://github.com/digvijay165/ForgeFlow-Workshop-Billing)
-
-<br>
-
-<a href="https://digvijayy.pages.dev/"><img src="public/forgeflow-screenshot.png" alt="ForgeFlow home screen: part search, New GST bill and New simple bill buttons, money to collect and recent bills" width="100%"></a>
+[**Live app**](https://digvijayy.pages.dev/) · [**How to make a bill**](#-make-a-bill-in-4-steps) · [**Features**](#-features) · [**Deploy your own**](SETUP.md) · [**Report a bug**](https://github.com/digvijay165/forgeflow/issues)
 
 </div>
 
 <br>
 
-## ✨ Highlights
+<a href="https://digvijayy.pages.dev/"><img src="docs/screenshots/home.png" alt="ForgeFlow home screen: part search, New GST bill and New simple bill buttons, money to collect and recent bills" width="100%"></a>
+
+<br>
+
+## 🧾 Make a bill in 4 steps
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+<img src="docs/screenshots/bill-form.png" alt="New bill form: part search with a QTY box, three parts added, 5% discount on the whole bill and the total" width="100%">
+
+</td>
+<td width="42%" valign="top">
+
+**1. Tap _New GST bill_ or _New simple bill_.**<br>
+Change your mind? There's a *With GST / Without GST* switch at the top of every bill.
+
+**2. Type the customer's name.**<br>
+Old customers pop up — their phone and address fill in by themselves.
+
+**3. Add parts.**<br>
+Type a part number or name, set **QTY**, press <kbd>Enter</kbd>. The price comes from your MRP list. Add the same part again and its quantity goes up.
+
+**4. Save & print.**<br>
+Add a discount on the whole bill if you like, note any money received, then print or save as PDF for WhatsApp.
+
+</td>
+</tr>
+</table>
+
+### What the printed bill looks like
+
+<table>
+<tr>
+<th width="50%">Without GST — simple bill</th>
+<th width="50%">With GST — tax invoice</th>
+</tr>
+<tr>
+<td valign="top"><img src="docs/screenshots/bill-simple.png" alt="Printed bill without GST: part no., description, qty, rate, amount, sub total and total" width="100%"></td>
+<td valign="top"><img src="docs/screenshots/bill-gst.png" alt="Printed GST bill: GST column, CGST and SGST breakup, 5% discount, paid amount and balance due" width="100%"></td>
+</tr>
+</table>
+
+<br>
+
+## 📱 Made for the shop counter and the phone
+
+<table>
+<tr>
+<td width="30%" valign="top"><img src="docs/screenshots/phone-home.png" alt="ForgeFlow on a phone: big buttons and a bottom menu bar" width="100%"></td>
+<td width="70%" valign="top">
+
+- **Big, clear buttons** and plain words — no training needed.
+- **Bottom menu on phones**, side menu on computers.
+- **Works without internet.** Bills are saved on the device first and sync when the connection is back.
+- **Install it like an app** from the browser menu (*Add to Home screen*).
+- **Hindi names print correctly** (Noto Sans Devanagari).
+- **Every phone and PC in the shop sees the same bills** once you sign in.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## ✨ Features
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### ⚡ Billing in seconds
-Search 60,000+ parts by number or name, type the quantity in the <b>QTY</b> box beside the search, press <kbd>Enter</kbd>. The price fills in by itself; adding a part again adds to its quantity.
+### ⚡ Fast billing
+Search 60,000+ parts by number or name. Set the quantity in the **QTY** box and press <kbd>Enter</kbd>. Repeat parts add to the quantity.
 
 </td>
 <td width="33%" valign="top">
 
 ### 🧾 GST or simple bills
-One switch per bill. <b>With GST</b>: CGST / SGST / IGST split and a tax table. <b>Without GST</b>: a plain invoice with no tax lines. Both have discount %, round-off, amount in words, UPI QR, print or PDF.
+**With GST**: CGST / SGST / IGST and a tax table. **Without GST**: a plain bill with no tax lines. Both: discount %, round-off, amount in words, UPI QR.
 
 </td>
 <td width="33%" valign="top">
@@ -61,14 +124,14 @@ Staff make bills and take payments. Only the owner can delete, see reports and e
 <tr>
 <td valign="top">
 
-### 📴 Works offline
-Everything is saved on the device first and synced when the internet is back. Installable on a phone like an app.
+### 📦 Stock & purchases
+Stock goes down with every bill and up with every purchase. Low-stock alerts and stock counts.
 
 </td>
 <td valign="top">
 
 ### 📊 Excel everywhere
-Upload MRP lists from `.xlsx`, back up to Excel, and auto-save every bill to an Excel file (or a OneDrive link).
+Upload MRP lists from `.xlsx`, back up to Excel, and auto-save every bill to an Excel file or a OneDrive link.
 
 </td>
 <td valign="top">
@@ -191,6 +254,7 @@ forgeflow/
 │   ├── sw.js · manifest.json   # Offline support and phone install
 │   └── icon.svg
 ├── functions/api/[[path]].js   # The API (Cloudflare Pages Functions)
+├── docs/                       # README banner and screenshots (not deployed)
 ├── schema.sql                  # D1 tables
 ├── wrangler.toml               # Cloudflare project + D1 binding
 ├── test/api.test.mjs           # End-to-end API tests
@@ -224,8 +288,13 @@ They start the API against a throwaway local database with a test signing key �
 **Deploy your own** — about 10 minutes, free, no card: see **[SETUP.md](SETUP.md)**. After that, publishing is one command:
 
 ```bash
-npm run deploy
+npm install          # once, on a new computer
+npx wrangler login   # once, to link your Cloudflare account
+npm run deploy       # publishes public/ and the API
 ```
+
+> [!NOTE]
+> The Cloudflare project is not connected to GitHub, so merging a pull request does **not** update the live site by itself. Run `npm run deploy` from an up-to-date `main` after merging.
 
 <br>
 
