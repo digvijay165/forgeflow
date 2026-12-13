@@ -4,9 +4,9 @@
 
 # ForgeFlow — Workshop Billing
 
-### Fast GST billing for machine-parts workshops, running on Cloudflare's edge.
+### Simple billing for machine-parts workshops — with GST or without — running on Cloudflare's edge.
 
-Type a part number, press <kbd>Enter</kbd>, and the MRP and GST fill in from your own price list.<br>
+Type a part number, set the quantity, press <kbd>Enter</kbd> — the price fills in from your own price list.<br>
 Bills, stock, purchases, expenses, GST reports and staff logins — on every phone and computer in the shop.
 
 <br>
@@ -25,11 +25,11 @@ Bills, stock, purchases, expenses, GST reports and staff logins — on every pho
 
 <br>
 
-[**Live app**](https://digvijayy.pages.dev/) · [**Deploy your own**](SETUP.md) · [**Report a bug**](https://github.com/digvijay165/digvijayy/issues) · [**Original edition**](https://github.com/digvijay165/ForgeFlow-Workshop-Billing)
+[**Live app**](https://digvijayy.pages.dev/) · [**Deploy your own**](SETUP.md) · [**Report a bug**](https://github.com/digvijay165/forgeflow/issues) · [**Original edition**](https://github.com/digvijay165/ForgeFlow-Workshop-Billing)
 
 <br>
 
-<a href="https://digvijayy.pages.dev/"><img src="public/forgeflow-screenshot.png" alt="ForgeFlow dashboard: price checker, money to collect, recent bills and a 6-month billing chart" width="100%"></a>
+<a href="https://digvijayy.pages.dev/"><img src="public/forgeflow-screenshot.png" alt="ForgeFlow home screen: part search, New GST bill and New simple bill buttons, money to collect and recent bills" width="100%"></a>
 
 </div>
 
@@ -42,13 +42,13 @@ Bills, stock, purchases, expenses, GST reports and staff logins — on every pho
 <td width="33%" valign="top">
 
 ### ⚡ Billing in seconds
-Search 60,000+ parts by number or name, press <kbd>Enter</kbd> to add them. MRP and GST fill in by themselves; repeat parts bump the quantity.
+Search 60,000+ parts by number or name, type the quantity in the <b>QTY</b> box beside the search, press <kbd>Enter</kbd>. The price fills in by itself; adding a part again adds to its quantity.
 
 </td>
 <td width="33%" valign="top">
 
-### 🧾 Proper GST invoices
-GST-inclusive MRP, CGST / SGST / IGST split, round-off, amount in words, UPI QR for the balance, print or PDF.
+### 🧾 GST or simple bills
+One switch per bill. <b>With GST</b>: CGST / SGST / IGST split and a tax table. <b>Without GST</b>: a plain invoice with no tax lines. Both have discount %, round-off, amount in words, UPI QR, print or PDF.
 
 </td>
 <td width="33%" valign="top">
@@ -87,8 +87,8 @@ Cloudflare Pages + D1 and Supabase Auth on free plans — no server to manage, n
 
 | Area | What you get |
 | --- | --- |
-| **Billing** | Instant part lookup across several price lists · type-and-Enter lines · labour and discounts · customer memory · estimates that convert to bills · part payments with balance due · copy a bill |
-| **GST** | MRP treated as tax-inclusive · CGST/SGST or IGST · GST breakup by rate · round-off and amount in words · print / Save as PDF |
+| **Billing** | Instant part lookup across several price lists · quantity box next to the search · type-and-Enter lines · labour, line discounts and a discount % on the whole bill · customer memory · estimates that convert to bills · part payments with balance due · copy a bill |
+| **GST** | Each bill is **with GST** or **without GST** (simple bill) · choose the default in Business settings · MRP treated as tax-inclusive · CGST/SGST or IGST · GST breakup by rate · round-off and amount in words · print / Save as PDF |
 | **Stock & money** | Stock falls with bills and rises with purchases · low-stock alerts · stock counts · supplier purchases with input GST · expenses by category |
 | **Reports** *(owner)* | GST summary · GSTR-1 helpers (B2B list, B2C by rate) · day-by-day sales and collections · rough profit |
 | **Team** | Email/password login · owner invites staff by email · staff limited to bills, stock, purchases and saved items |
@@ -169,7 +169,8 @@ If the daily request limit is ever reached, the app keeps working offline and sy
 
 | Layer | Built with |
 | --- | --- |
-| App | HTML5, CSS3, vanilla JavaScript — one page, no framework, no build step |
+| App | HTML5, CSS3, vanilla JavaScript — one page, no framework, no build step · simple, flat design with big touch targets and a bottom tab bar on phones |
+| Fonts | Plus Jakarta Sans, with Noto Sans Devanagari so Hindi names print and display correctly |
 | On the device | `localStorage` for bills, IndexedDB for price lists, a service worker for offline use |
 | Excel | Native `.xlsx` reader and writer using `DecompressionStream` / a hand-written zip — no libraries |
 | API | Cloudflare Pages Functions (`functions/api/[[path]].js`), Supabase JWT verified with WebCrypto against the project's JWKS |
@@ -182,7 +183,7 @@ If the daily request limit is ever reached, the app keeps working offline and sy
 ## 📁 Project structure
 
 ```
-digvijayy/
+forgeflow/
 ├── public/                     # The website (deployed as-is)
 │   ├── index.html              # The whole app: UI, styles and logic
 │   ├── js/cloud.js             # Login, roles, sync, price-list upload, moving a shop
@@ -205,8 +206,8 @@ digvijayy/
 **Run it locally**
 
 ```bash
-git clone https://github.com/digvijay165/digvijayy.git
-cd digvijayy
+git clone https://github.com/digvijay165/forgeflow.git
+cd forgeflow
 npm install
 npm run db:local      # create the tables in a local D1
 npm run dev           # http://localhost:8788
@@ -243,6 +244,8 @@ npm run deploy
 - [x] Stock, purchases, expenses and GST reports
 - [x] Excel backup, restore and auto-save
 - [x] Cloudflare Pages + D1 backend
+- [x] Bills with or without GST, quantity box in the part search, whole-bill discount
+- [x] Simple redesign for everyday use on phones and shop counters
 - [ ] One-time invite codes for staff
 - [ ] HSN codes on bills
 - [ ] Send the bill PDF straight to WhatsApp
