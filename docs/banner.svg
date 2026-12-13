@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#0b4f49"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity=".28"/></filter>
+  </defs>
+  <rect width="1280" height="400" rx="24" fill="url(#bg)"/>
+  <path d="M1249.6 32.2L1265.8 34.2L1265.8 45.8L1249.6 47.8L1246.1 63.1L1259.8 72.0L1254.8 82.4L1239.3 77.2L1229.5 89.5L1238.0 103.5L1229.0 110.7L1217.2 99.3L1203.1 106.1L1204.7 122.4L1193.5 124.9L1187.8 109.6L1172.2 109.6L1166.5 124.9L1155.3 122.4L1156.9 106.1L1142.8 99.3L1131.0 110.7L1122.0 103.5L1130.5 89.5L1120.7 77.2L1105.2 82.4L1100.2 72.0L1113.9 63.1L1110.4 47.8L1094.2 45.8L1094.2 34.2L1110.4 32.2L1113.9 16.9L1100.2 8.0L1105.2 -2.4L1120.7 2.8L1130.5 -9.5L1122.0 -23.5L1131.0 -30.7L1142.8 -19.3L1156.9 -26.1L1155.3 -42.4L1166.5 -44.9L1172.2 -29.6L1187.8 -29.6L1193.5 -44.9L1204.7 -42.4L1203.1 -26.1L1217.2 -19.3L1229.0 -30.7L1238.0 -23.5L1229.5 -9.5L1239.3 2.8L1254.8 -2.4L1259.8 8.0L1246.1 16.9Z" fill="#ffffff" opacity=".06"/>
+  <path d="M115.4 372.8L127.7 374.5L127.7 385.5L115.4 387.2L111.0 400.9L119.9 409.5L113.5 418.4L102.5 412.5L90.9 421.0L93.0 433.2L82.7 436.6L77.2 425.4L62.8 425.4L57.3 436.6L47.0 433.2L49.1 421.0L37.5 412.5L26.5 418.4L20.1 409.5L29.0 400.9L24.6 387.2L12.3 385.5L12.3 374.5L24.6 372.8L29.0 359.1L20.1 350.5L26.5 341.6L37.5 347.5L49.1 339.0L47.0 326.8L57.3 323.4L62.8 334.6L77.2 334.6L82.7 323.4L93.0 326.8L90.9 339.0L102.5 347.5L113.5 341.6L119.9 350.5L111.0 359.1Z" fill="#ffffff" opacity=".06"/>
+  <g transform="translate(80 96)">
+    <rect width="72" height="72" rx="18" fill="#ffffff"/>
+    <path d="M54.6 32.3L61.8 32.9L61.8 39.1L54.6 39.7L51.8 46.6L56.4 52.1L52.1 56.4L46.6 51.8L39.7 54.6L39.1 61.8L32.9 61.8L32.3 54.6L25.4 51.8L19.9 56.4L15.6 52.1L20.2 46.6L17.4 39.7L10.2 39.1L10.2 32.9L17.4 32.3L20.2 25.4L15.6 19.9L19.9 15.6L25.4 20.2L32.3 17.4L32.9 10.2L39.1 10.2L39.7 17.4L46.6 20.2L52.1 15.6L56.4 19.9L51.8 25.4Z" fill="#0f766e"/><circle cx="36" cy="36" r="9" fill="#ffffff"/>
+    <text x="96" y="54" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#ffffff" letter-spacing="-1">ForgeFlow</text>
+  </g>
+  <text x="80" y="232" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">Simple billing for workshops &amp; parts shops</text>
+  <text x="80" y="276" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" fill="#cdeae5">Search a part · set the quantity · press Enter · print the bill</text>
+  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">
+    <rect x="80" y="310" width="148" height="40" rx="20" fill="#ffffff"/><text x="154" y="336" text-anchor="middle" fill="#0f766e">With GST</text>
+    <rect x="240" y="310" width="172" height="40" rx="20" fill="#ffffff22" stroke="#ffffff66"/><text x="326" y="336" text-anchor="middle" fill="#ffffff">Without GST</text>
+    <rect x="424" y="310" width="168" height="40" rx="20" fill="#ffffff22" stroke="#ffffff66"/><text x="508" y="336" text-anchor="middle" fill="#ffffff">Works offline</text>
+  </g>
+  <g transform="translate(790 52) rotate(-3)" filter="url(#sh)" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+    <rect width="400" height="300" rx="14" fill="#ffffff"/>
+    <text x="28" y="46" font-size="17" font-weight="800" fill="#1c1917">DEMO ENGINEERING WORKS</text>
+    <text x="372" y="46" font-size="15" font-weight="800" fill="#1c1917" text-anchor="end" letter-spacing="3">INVOICE</text>
+    <rect x="28" y="60" width="344" height="3" fill="#1c1917"/>
+    <g font-size="11" font-weight="700" fill="#78716c"><text x="28" y="92">ITEM</text><text x="250" y="92" text-anchor="end">QTY</text><text x="372" y="92" text-anchor="end">AMOUNT</text></g>
+    <g font-size="14" fill="#1c1917"><text x="28" y="124">VALVE COTTER</text><text x="250" y="124" text-anchor="end">32</text><text x="372" y="124" text-anchor="end">₹3,552.00</text></g><rect x="28" y="134" width="344" height="1" fill="#e7e5e4"/>
+    <g font-size="14" fill="#1c1917"><text x="28" y="156">INLET VALVE</text><text x="250" y="156" text-anchor="end">8</text><text x="372" y="156" text-anchor="end">₹2,280.08</text></g><rect x="28" y="166" width="344" height="1" fill="#e7e5e4"/>
+    <g font-size="14" fill="#1c1917"><text x="28" y="188">PISTON KIT</text><text x="250" y="188" text-anchor="end">1</text><text x="372" y="188" text-anchor="end">₹17,757.01</text></g><rect x="28" y="198" width="344" height="1" fill="#e7e5e4"/>
+    <text x="200" y="250" font-size="14" fill="#78716c">Discount (5%)</text><text x="372" y="250" font-size="14" fill="#c2410c" text-anchor="end">−₹1,179.45</text>
+    <rect x="200" y="262" width="172" height="2" fill="#1c1917"/>
+    <text x="200" y="286" font-size="18" font-weight="800" fill="#1c1917">Total</text><text x="372" y="286" font-size="18" font-weight="800" fill="#1c1917" text-anchor="end">₹22,410</text>
+  </g>
+</svg>
